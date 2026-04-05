@@ -1,7 +1,7 @@
 {
-    "date": "2026-03-30",
-    "next_rebalance": "2026-03-31",
-    "regime_confidence": -0.48,
+    "date": "2026-04-02",
+    "next_rebalance": "2026-04-03",
+    "regime_confidence": -0.51,
     "allocation": {
         "equity": 65,
         "gold": 35,
@@ -10,727 +10,801 @@
     "portfolio": [
         {
             "symbol": "NATIONALUM",
-            "weight": 7.2,
+            "weight": 7.3,
             "sector": "",
-            "score": 2.26
+            "score": 2.46
         },
         {
             "symbol": "SHRIRAMFIN",
-            "weight": 6.0,
+            "weight": 5.9,
             "sector": "",
-            "score": 0.32
+            "score": 0.4
         },
         {
             "symbol": "GVT&D",
-            "weight": 4.8,
+            "weight": 5.2,
             "sector": "",
-            "score": 1.15
+            "score": 1.3
         },
         {
             "symbol": "FEDERALBNK",
-            "weight": 4.2,
+            "weight": 4.3,
             "sector": "",
-            "score": 0.27
+            "score": 0.35
         },
         {
             "symbol": "INDIANB",
             "weight": 4.2,
             "sector": "",
-            "score": 0.18
-        },
-        {
-            "symbol": "BANKINDIA",
-            "weight": 4.0,
-            "sector": "",
-            "score": 0.83
+            "score": 0.33
         },
         {
             "symbol": "SBIN",
             "weight": 3.9,
             "sector": "",
-            "score": -0.19
+            "score": -0.02
+        },
+        {
+            "symbol": "BANKINDIA",
+            "weight": 3.8,
+            "sector": "",
+            "score": 0.8
         },
         {
             "symbol": "UNIONBANK",
             "weight": 3.5,
             "sector": "",
-            "score": -0.04
-        },
-        {
-            "symbol": "AUBANK",
-            "weight": 3.3,
-            "sector": "",
-            "score": 1.06
+            "score": 0.15
         },
         {
             "symbol": "BHARATFORG",
             "weight": 3.3,
             "sector": "",
-            "score": 0.44
+            "score": 0.3
+        },
+        {
+            "symbol": "AUBANK",
+            "weight": 3.2,
+            "sector": "",
+            "score": 0.89
         },
         {
             "symbol": "ABCAPITAL",
-            "weight": 3.1,
+            "weight": 2.8,
             "sector": "",
-            "score": 0.83
+            "score": 0.56
         },
         {
             "symbol": "HINDALCO",
-            "weight": 2.6,
+            "weight": 2.5,
             "sector": "",
-            "score": 0.01
+            "score": 0.18
         },
         {
             "symbol": "LTF",
-            "weight": 2.6,
+            "weight": 2.3,
             "sector": "",
-            "score": 0.81
+            "score": 0.38
         },
         {
-            "symbol": "MUTHOOTFIN",
-            "weight": 2.2,
+            "symbol": "POWERINDIA",
+            "weight": 2.3,
             "sector": "",
-            "score": 0.66
+            "score": 1.08
         },
         {
             "symbol": "CANBK",
-            "weight": 2.2,
+            "weight": 2.0,
             "sector": "",
             "score": 0.71
         },
         {
-            "symbol": "POWERINDIA",
+            "symbol": "MUTHOOTFIN",
             "weight": 2.0,
             "sector": "",
-            "score": 0.74
+            "score": 0.51
         },
         {
             "symbol": "HINDZINC",
-            "weight": 1.8,
+            "weight": 1.6,
             "sector": "",
-            "score": 0.33
+            "score": 0.3
         },
         {
             "symbol": "CUMMINSIND",
+            "weight": 1.6,
+            "sector": "",
+            "score": 0.55
+        },
+        {
+            "symbol": "BSE",
             "weight": 1.4,
             "sector": "",
-            "score": 0.41
+            "score": 0.35
         },
         {
             "symbol": "TORNTPHARM",
             "weight": 1.3,
             "sector": "",
-            "score": 0.21
+            "score": 0.74
         },
         {
             "symbol": "APLAPOLLO",
-            "weight": 1.3,
-            "sector": "",
-            "score": 0.76
-        },
-        {
-            "symbol": "BSE",
             "weight": 1.2,
             "sector": "",
-            "score": 0.01
-        },
-        {
-            "symbol": "EICHERMOT",
-            "weight": 1.2,
-            "sector": "",
-            "score": 0.59
+            "score": 0.64
         },
         {
             "symbol": "COALINDIA",
-            "weight": 1.1,
+            "weight": 1.2,
             "sector": "",
-            "score": 0.56
+            "score": 0.43
         },
         {
-            "symbol": "INDUSTOWER",
-            "weight": 0.7,
+            "symbol": "EICHERMOT",
+            "weight": 1.1,
             "sector": "",
-            "score": 0.76
+            "score": 0.51
         },
         {
             "symbol": "BEL",
             "weight": 0.7,
             "sector": "",
-            "score": 0.66
+            "score": 0.74
         },
         {
-            "symbol": "BANKBARODA",
+            "symbol": "INDUSTOWER",
             "weight": 0.7,
             "sector": "",
-            "score": 0.4
+            "score": 0.82
         },
         {
             "symbol": "APARINDS",
             "weight": 0.6,
             "sector": "",
-            "score": 0.31
+            "score": 0.21
+        },
+        {
+            "symbol": "BANKBARODA",
+            "weight": 0.6,
+            "sector": "",
+            "score": 0.34
+        },
+        {
+            "symbol": "LUPIN",
+            "weight": 0.5,
+            "sector": "",
+            "score": 0.17
+        },
+        {
+            "symbol": "ONGC",
+            "weight": 0.5,
+            "sector": "",
+            "score": 0.51
         },
         {
             "symbol": "M&MFIN",
             "weight": 0.5,
             "sector": "",
-            "score": 0.1
+            "score": 0.0
         },
         {
-            "symbol": "LUPIN",
-            "weight": 0.4,
+            "symbol": "ABB",
+            "weight": 0.5,
             "sector": "",
-            "score": 0.18
+            "score": 0.03
         },
         {
             "symbol": "MOTHERSON",
             "weight": 0.4,
             "sector": "",
-            "score": 0.5
+            "score": 0.49
         },
         {
-            "symbol": "ABB",
+            "symbol": "OIL",
             "weight": 0.4,
             "sector": "",
-            "score": 0.65
+            "score": 0.04
         },
         {
             "symbol": "MAHABANK",
             "weight": 0.4,
             "sector": "",
-            "score": 0.86
+            "score": 0.98
         },
         {
             "symbol": "AXISBANK",
             "weight": 0.4,
             "sector": "",
-            "score": 0.47
+            "score": 0.53
         },
         {
-            "symbol": "OIL",
+            "symbol": "AUROPHARMA",
             "weight": 0.4,
             "sector": "",
-            "score": 0.14
-        },
-        {
-            "symbol": "NMDC",
-            "weight": 0.3,
-            "sector": "",
-            "score": 0.59
-        },
-        {
-            "symbol": "ONGC",
-            "weight": 0.3,
-            "sector": "",
-            "score": 0.54
+            "score": 0.17
         },
         {
             "symbol": "NYKAA",
             "weight": 0.3,
             "sector": "",
-            "score": 0.34
-        },
-        {
-            "symbol": "AUROPHARMA",
-            "weight": 0.3,
-            "sector": "",
-            "score": 0.08
-        },
-        {
-            "symbol": "IDFCFIRSTB",
-            "weight": 0.3,
-            "sector": "",
-            "score": -0.44
+            "score": 0.53
         },
         {
             "symbol": "NTPC",
             "weight": 0.3,
             "sector": "",
-            "score": -0.01
+            "score": 0.61
+        },
+        {
+            "symbol": "NMDC",
+            "weight": 0.3,
+            "sector": "",
+            "score": 0.61
+        },
+        {
+            "symbol": "IDFCFIRSTB",
+            "weight": 0.2,
+            "sector": "",
+            "score": -0.44
         },
         {
             "symbol": "ASTRAL",
             "weight": 0.2,
             "sector": "",
-            "score": 0.04
+            "score": 0.71
+        },
+        {
+            "symbol": "GLENMARK",
+            "weight": 0.2,
+            "sector": "",
+            "score": -0.03
         },
         {
             "symbol": "NESTLEIND",
             "weight": 0.2,
             "sector": "",
-            "score": 0.59
+            "score": 0.57
         },
         {
             "symbol": "BPCL",
-            "weight": 0.2,
-            "sector": "",
-            "score": 0.27
-        },
-        {
-            "symbol": "GLENMARK",
             "weight": 0.1,
             "sector": "",
-            "score": 0.06
+            "score": 0.2
         },
         {
             "symbol": "JINDALSTEL",
             "weight": 0.1,
             "sector": "",
-            "score": 0.73
+            "score": -0.12
+        },
+        {
+            "symbol": "ADANIPOWER",
+            "weight": 0.1,
+            "sector": "",
+            "score": 0.17
         },
         {
             "symbol": "SBILIFE",
             "weight": 0.1,
             "sector": "",
-            "score": 0.48
+            "score": 0.37
         },
         {
             "symbol": "IPCALAB",
             "weight": 0.1,
             "sector": "",
-            "score": 0.01
+            "score": 0.51
+        },
+        {
+            "symbol": "NLCINDIA",
+            "weight": 0.1,
+            "sector": "",
+            "score": 0.04
+        },
+        {
+            "symbol": "LINDEINDIA",
+            "weight": 0.1,
+            "sector": "",
+            "score": -0.06
         },
         {
             "symbol": "KEI",
             "weight": 0.1,
             "sector": "",
-            "score": 0.67
+            "score": 0.65
         },
         {
             "symbol": "NAM-INDIA",
             "weight": 0.1,
             "sector": "",
-            "score": 0.56
+            "score": 0.45
         },
         {
             "symbol": "POLYCAB",
             "weight": 0.1,
             "sector": "",
-            "score": 0.52
+            "score": 0.48
         },
         {
             "symbol": "MARUTI",
             "weight": 0.1,
             "sector": "",
-            "score": -0.12
-        },
-        {
-            "symbol": "LINDEINDIA",
-            "weight": 0.0,
-            "sector": "",
-            "score": 0.48
+            "score": -0.13
         },
         {
             "symbol": "AJANTPHARM",
             "weight": 0.0,
             "sector": "",
-            "score": 0.55
-        },
-        {
-            "symbol": "HEROMOTOCO",
-            "weight": 0.0,
-            "sector": "",
-            "score": 0.52
-        },
-        {
-            "symbol": "PNB",
-            "weight": 0.0,
-            "sector": "",
-            "score": 0.16
-        },
-        {
-            "symbol": "SUNDARMFIN",
-            "weight": 0.0,
-            "sector": "",
-            "score": 0.15
-        },
-        {
-            "symbol": "JSL",
-            "weight": 0.0,
-            "sector": "",
-            "score": 0.3
-        },
-        {
-            "symbol": "ADANIPOWER",
-            "weight": 0.0,
-            "sector": "",
-            "score": -0.18
-        },
-        {
-            "symbol": "3MINDIA",
-            "weight": 0.0,
-            "sector": "",
-            "score": 0.32
-        },
-        {
-            "symbol": "ADANIPORTS",
-            "weight": 0.0,
-            "sector": "",
-            "score": 0.3
-        },
-        {
-            "symbol": "POWERGRID",
-            "weight": 0.0,
-            "sector": "",
-            "score": 0.56
+            "score": 0.5
         },
         {
             "symbol": "AIAENG",
             "weight": 0.0,
             "sector": "",
-            "score": 0.64
+            "score": 0.72
         },
         {
-            "symbol": "NLCINDIA",
+            "symbol": "SUNDARMFIN",
             "weight": 0.0,
             "sector": "",
-            "score": -0.2
+            "score": 0.25
+        },
+        {
+            "symbol": "HEROMOTOCO",
+            "weight": 0.0,
+            "sector": "",
+            "score": 0.4
+        },
+        {
+            "symbol": "JSL",
+            "weight": 0.0,
+            "sector": "",
+            "score": 0.24
+        },
+        {
+            "symbol": "MARICO",
+            "weight": 0.0,
+            "sector": "",
+            "score": -0.06
+        },
+        {
+            "symbol": "3MINDIA",
+            "weight": 0.0,
+            "sector": "",
+            "score": 0.26
+        },
+        {
+            "symbol": "ADANIPORTS",
+            "weight": 0.0,
+            "sector": "",
+            "score": 0.4
+        },
+        {
+            "symbol": "POWERGRID",
+            "weight": 0.0,
+            "sector": "",
+            "score": 0.43
         },
         {
             "symbol": "SUNPHARMA",
             "weight": 0.0,
             "sector": "",
-            "score": 0.56
+            "score": 0.37
         }
     ],
     "changes": {
         "buy": [
+            "3MINDIA",
+            "ABB",
+            "ABCAPITAL",
+            "ADANIPORTS",
+            "ADANIPOWER",
+            "AIAENG",
+            "AJANTPHARM",
+            "APARINDS",
+            "APLAPOLLO",
+            "ASTRAL",
+            "AUBANK",
+            "AUROPHARMA",
+            "AXISBANK",
+            "BANKBARODA",
+            "BANKINDIA",
+            "BEL",
+            "BHARATFORG",
+            "BPCL",
+            "BSE",
+            "CANBK",
+            "COALINDIA",
+            "CUMMINSIND",
+            "EICHERMOT",
+            "FEDERALBNK",
+            "GLENMARK",
+            "GVT&D",
+            "HEROMOTOCO",
+            "HINDALCO",
+            "HINDZINC",
+            "IDFCFIRSTB",
+            "INDIANB",
+            "INDUSTOWER",
             "IPCALAB",
+            "JINDALSTEL",
+            "JSL",
+            "KEI",
             "LINDEINDIA",
+            "LTF",
+            "LUPIN",
+            "M&MFIN",
+            "MAHABANK",
+            "MARICO",
+            "MARUTI",
+            "MOTHERSON",
+            "MUTHOOTFIN",
+            "NAM-INDIA",
+            "NATIONALUM",
+            "NESTLEIND",
             "NLCINDIA",
+            "NMDC",
+            "NTPC",
+            "NYKAA",
+            "OIL",
+            "ONGC",
+            "POLYCAB",
             "POWERGRID",
-            "SUNPHARMA"
+            "POWERINDIA",
+            "SBILIFE",
+            "SBIN",
+            "SHRIRAMFIN",
+            "SUNDARMFIN",
+            "SUNPHARMA",
+            "TORNTPHARM",
+            "UNIONBANK"
         ],
-        "sell": [
-            "CHOLAFIN",
-            "IDBI"
-        ]
+        "sell": []
     },
     "pending_trades": [
         {
             "action": "SELL",
-            "symbol": "MUTHOOTFIN",
-            "shares": 19.48,
-            "price": 3208.5,
-            "value": 62504.0,
-            "reason": "Exit (dropped from top ranks)"
-        },
-        {
-            "action": "SELL",
             "symbol": "LTF",
-            "shares": 247.5,
-            "price": 242.85,
-            "value": 60106.0,
-            "reason": "Exit (dropped from top ranks)"
-        },
-        {
-            "action": "SELL",
-            "symbol": "ABCAPITAL",
-            "shares": 198.93,
-            "price": 295.75,
-            "value": 58835.0,
+            "shares": 276.44,
+            "price": 240.35,
+            "value": 66441.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
             "symbol": "HINDZINC",
-            "shares": 111.91,
-            "price": 509.2,
-            "value": 56984.0,
+            "shares": 123.33,
+            "price": 515.75,
+            "value": 63607.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
-            "symbol": "CANBK",
-            "shares": 335.81,
-            "price": 126.07,
-            "value": 42336.0,
+            "symbol": "MUTHOOTFIN",
+            "shares": 19.71,
+            "price": 3178.8,
+            "value": 62669.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
             "symbol": "AUBANK",
-            "shares": 48.21,
-            "price": 846.9,
-            "value": 40828.0,
+            "shares": 67.43,
+            "price": 868.25,
+            "value": 58549.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
-            "symbol": "HINDALCO",
-            "shares": 45.52,
-            "price": 893.9,
-            "value": 40652.0,
-            "reason": "Trim (weight decrease)"
-        },
-        {
-            "action": "SELL",
-            "symbol": "SHRIRAMFIN",
-            "shares": 40.85,
-            "price": 880.7,
-            "value": 35940.0,
-            "reason": "Trim (weight decrease)"
+            "symbol": "ABCAPITAL",
+            "shares": 182.26,
+            "price": 298.25,
+            "value": 54359.0,
+            "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
             "symbol": "BANKINDIA",
-            "shares": 250.62,
-            "price": 140.14,
-            "value": 35122.0,
+            "shares": 359.75,
+            "price": 139.16,
+            "value": 50063.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
-            "symbol": "UNIONBANK",
-            "shares": 174.98,
-            "price": 168.83,
-            "value": 29512.0,
+            "symbol": "CANBK",
+            "shares": 369.07,
+            "price": 127.04,
+            "value": 46886.0,
+            "reason": "Exit (dropped from top ranks)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "SHRIRAMFIN",
+            "shares": 39.24,
+            "price": 891.6,
+            "value": 34950.0,
+            "reason": "Trim (weight decrease)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "NATIONALUM",
+            "shares": 67.84,
+            "price": 401.8,
+            "value": 27231.0,
+            "reason": "Trim (weight decrease)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "HINDALCO",
+            "shares": 24.29,
+            "price": 916.25,
+            "value": 22229.0,
+            "reason": "Trim (weight decrease)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "FEDERALBNK",
+            "shares": 82.51,
+            "price": 265.55,
+            "value": 21888.0,
             "reason": "Trim (weight decrease)"
         },
         {
             "action": "SELL",
             "symbol": "EICHERMOT",
-            "shares": 3.5,
-            "price": 6681.5,
-            "value": 23401.0,
+            "shares": 2.86,
+            "price": 6649.5,
+            "value": 19013.0,
             "reason": "Exit (dropped from top ranks)"
-        },
-        {
-            "action": "SELL",
-            "symbol": "NMDC",
-            "shares": 300.84,
-            "price": 77.68,
-            "value": 23370.0,
-            "reason": "Exit (dropped from top ranks)"
-        },
-        {
-            "action": "SELL",
-            "symbol": "NATIONALUM",
-            "shares": 50.5,
-            "price": 389.5,
-            "value": 19651.0,
-            "reason": "Trim (weight decrease)"
-        },
-        {
-            "action": "SELL",
-            "symbol": "SBIN",
-            "shares": 19.19,
-            "price": 993.2,
-            "value": 19045.0,
-            "reason": "Trim (weight decrease)"
-        },
-        {
-            "action": "SELL",
-            "symbol": "INDIANB",
-            "shares": 16.5,
-            "price": 857.3,
-            "value": 14128.0,
-            "reason": "Trim (weight decrease)"
         },
         {
             "action": "SELL",
             "symbol": "BANKBARODA",
-            "shares": 53.01,
-            "price": 251.95,
-            "value": 13357.0,
+            "shares": 70.73,
+            "price": 249.56,
+            "value": 17650.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
-            "symbol": "INDUSTOWER",
-            "shares": 16.22,
-            "price": 421.1,
-            "value": 6829.0,
+            "symbol": "UNIONBANK",
+            "shares": 99.84,
+            "price": 171.99,
+            "value": 17154.0,
+            "reason": "Trim (weight decrease)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "M&MFIN",
+            "shares": 55.13,
+            "price": 285.15,
+            "value": 15720.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
-            "symbol": "PNB",
-            "shares": 53.81,
-            "price": 102.23,
-            "value": 5501.0,
+            "symbol": "SBIN",
+            "shares": 12.27,
+            "price": 1018.4,
+            "value": 12484.0,
+            "reason": "Trim (weight decrease)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "NMDC",
+            "shares": 146.85,
+            "price": 78.08,
+            "value": 11466.0,
             "reason": "Exit (dropped from top ranks)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "MARUTI",
+            "shares": 0.84,
+            "price": 12631.0,
+            "value": 10587.0,
+            "reason": "Exit (dropped from top ranks)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "LTIM",
+            "shares": 2.32,
+            "price": 4317.2,
+            "value": 10024.0,
+            "reason": "Exit (dropped from top ranks)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "HEROMOTOCO",
+            "shares": 1.38,
+            "price": 5011.5,
+            "value": 6904.0,
+            "reason": "Exit (dropped from top ranks)"
+        },
+        {
+            "action": "SELL",
+            "symbol": "INDIANB",
+            "shares": 7.64,
+            "price": 869.4,
+            "value": 6638.0,
+            "reason": "Trim (weight decrease)"
         },
         {
             "action": "SELL",
             "symbol": "MAHABANK",
-            "shares": 84.13,
-            "price": 62.49,
-            "value": 5257.0,
+            "shares": 80.28,
+            "price": 63.89,
+            "value": 5129.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "SELL",
             "symbol": "IDFCFIRSTB",
-            "shares": 70.94,
-            "price": 59.9,
-            "value": 4249.0,
+            "shares": 82.53,
+            "price": 60.22,
+            "value": 4970.0,
             "reason": "Exit (dropped from top ranks)"
         },
         {
             "action": "BUY",
             "symbol": "GOLDBEES",
-            "shares": 1063.46,
-            "price": 120.45,
-            "value": 128094.0,
+            "shares": 1257.45,
+            "price": 120.58,
+            "value": 151624.0,
             "reason": "Gold rebalance"
         },
         {
             "action": "BUY",
             "symbol": "GVT&D",
-            "shares": 13.52,
-            "price": 3654.9,
-            "value": 49474.0,
+            "shares": 15.05,
+            "price": 3822.2,
+            "value": 57577.0,
             "reason": "New entry"
         },
         {
             "action": "BUY",
             "symbol": "POWERINDIA",
-            "shares": 2.03,
-            "price": 24295.0,
-            "value": 49474.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "ONGC",
-            "shares": 141.0,
-            "price": 287.45,
-            "value": 40570.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "BHARATFORG",
-            "shares": 21.24,
-            "price": 1682.4,
-            "value": 35773.0,
+            "shares": 2.27,
+            "price": 25325.0,
+            "value": 57577.0,
             "reason": "New entry"
         },
         {
             "action": "BUY",
             "symbol": "CUMMINSIND",
-            "shares": 7.54,
-            "price": 4535.4,
-            "value": 34236.0,
+            "shares": 10.19,
+            "price": 4646.5,
+            "value": 47416.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
+            "symbol": "ONGC",
+            "shares": 156.08,
+            "price": 287.2,
+            "value": 44872.0,
             "reason": "New entry"
         },
         {
             "action": "BUY",
             "symbol": "COALINDIA",
-            "shares": 67.09,
-            "price": 459.6,
-            "value": 30866.0,
+            "shares": 88.58,
+            "price": 449.35,
+            "value": 39842.0,
             "reason": "Add (weight increase)"
         },
         {
             "action": "BUY",
+            "symbol": "BSE",
+            "shares": 12.33,
+            "price": 2851.4,
+            "value": 35195.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
+            "symbol": "BHARATFORG",
+            "shares": 19.48,
+            "price": 1642.6,
+            "value": 32032.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
             "symbol": "APARINDS",
-            "shares": 2.95,
-            "price": 9988.0,
-            "value": 29487.0,
+            "shares": 2.7,
+            "price": 9832.0,
+            "value": 26576.0,
             "reason": "New entry"
         },
         {
             "action": "BUY",
-            "symbol": "FEDERALBNK",
-            "shares": 103.71,
-            "price": 262.85,
-            "value": 27287.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "TORNTPHARM",
-            "shares": 5.79,
-            "price": 4217.1,
-            "value": 24429.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "LUPIN",
-            "shares": 9.97,
-            "price": 2322.7,
-            "value": 23187.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "OIL",
-            "shares": 43.41,
-            "price": 487.35,
-            "value": 21177.0,
+            "symbol": "ADANIPOWER",
+            "shares": 150.4,
+            "price": 159.97,
+            "value": 24083.0,
             "reason": "New entry"
         },
         {
             "action": "BUY",
             "symbol": "AUROPHARMA",
-            "shares": 13.84,
-            "price": 1318.8,
-            "value": 18268.0,
+            "shares": 17.94,
+            "price": 1333.7,
+            "value": 23946.0,
             "reason": "New entry"
         },
         {
             "action": "BUY",
-            "symbol": "GLENMARK",
-            "shares": 7.94,
-            "price": 2159.0,
-            "value": 17156.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "ASTRAL",
-            "shares": 10.06,
-            "price": 1622.8,
-            "value": 16346.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "IPCALAB",
-            "shares": 9.45,
-            "price": 1590.6,
-            "value": 15050.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "NTPC",
-            "shares": 37.46,
-            "price": 376.0,
-            "value": 14097.0,
-            "reason": "New entry"
-        },
-        {
-            "action": "BUY",
-            "symbol": "BSE",
-            "shares": 5.03,
-            "price": 2717.8,
-            "value": 13693.0,
-            "reason": "Add (weight increase)"
-        },
-        {
-            "action": "BUY",
-            "symbol": "ADANIPOWER",
-            "shares": 37.84,
-            "price": 152.6,
-            "value": 5780.0,
+            "symbol": "LUPIN",
+            "shares": 10.35,
+            "price": 2274.5,
+            "value": 23570.0,
             "reason": "New entry"
         },
         {
             "action": "BUY",
             "symbol": "NLCINDIA",
-            "shares": 17.71,
-            "price": 272.5,
-            "value": 4831.0,
+            "shares": 57.35,
+            "price": 278.6,
+            "value": 15994.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
+            "symbol": "OIL",
+            "shares": 32.68,
+            "price": 480.15,
+            "value": 15708.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
+            "symbol": "ABB",
+            "shares": 2.51,
+            "price": 6142.0,
+            "value": 15458.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
+            "symbol": "GLENMARK",
+            "shares": 5.53,
+            "price": 2091.8,
+            "value": 11586.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
+            "symbol": "MARICO",
+            "shares": 12.43,
+            "price": 761.35,
+            "value": 9472.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
+            "symbol": "LINDEINDIA",
+            "shares": 1.29,
+            "price": 7296.5,
+            "value": 9458.0,
+            "reason": "New entry"
+        },
+        {
+            "action": "BUY",
+            "symbol": "JINDALSTEL",
+            "shares": 5.42,
+            "price": 1137.9,
+            "value": 6176.0,
             "reason": "New entry"
         }
     ],
-    "price_warnings": [],
+    "price_warnings": [
+        "LTIM (used 2026-03-09)"
+    ],
     "tranche_info": {
         "total_tranches": 50,
-        "next_tranche": 32
+        "next_tranche": 34
     }
 }
